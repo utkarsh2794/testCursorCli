@@ -13539,3 +13539,106 @@ Time for 'build typescript dependencies' 0.04780399985611439
 [NX v21.3.11 Daemon Server] - 2025-08-10T15:45:10.870Z - Time taken for 'total for creating and serializing project graph' 0.5261389994993806ms
 [NX v21.3.11 Daemon Server] - 2025-08-10T15:45:10.920Z - Done responding to the client project-graph
 [NX v21.3.11 Daemon Server] - 2025-08-10T15:45:10.920Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 0. Response time: 51.
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:45:22.407Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:45:25.233Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:45:25.434Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:45:25.566Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:45:25.740Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:45:26.022Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:45:26.600Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:45:26.601Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:45:26.602Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:45:26.603Z - Time taken for 'total for creating and serializing project graph' 0.7947949999943376ms
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:45:26.683Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:45:26.872Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:45:26.941Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:45:27.006Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:45:27.051Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:45:27.051Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 2. Response time: 449.
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:49.507Z - [WATCHER]: apps/api/src/main/java/com/example/api/HelloController.java was modified
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:49.514Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:49.621Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:49.621Z - [REQUEST]: apps/api/src/main/java/com/example/api/HelloController.java
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:49.622Z - [REQUEST]: 
+Time for '@nxrocks/nx-spring-boot:createNodes' 11.701197000220418
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 25.498223999515176
+Time for 'nx/core/package-json:createNodes' 3.4609739994630218
+Time for 'nx/core/project-json:createNodes' 2.4654699992388487
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:49.775Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:49.781Z - Done responding to the client handleHashGlob
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:49.781Z - Handled HASH_GLOB. Handling time: 2. Response time: 6.
+Time for '@nx/next/plugin:createNodes' 69.20644900016487
+Time for 'total for sendMessageToDaemon()' 59.51461899932474
+Time for 'deserialize daemon response' 0.03427999932318926
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:49.787Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:49.789Z - Done responding to the client handleHashMultiGlob
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:49.789Z - Handled HASH_GLOB. Handling time: 5. Response time: 2.
+Time for '@nx/jest/plugin:createNodes' 75.44932099990547
+Time for 'total for sendMessageToDaemon()' 65.44924400001764
+Time for 'deserialize daemon response' 0.026162000373005867
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:49.793Z - Time taken for 'hash changed files from watcher' 4.810808000154793ms
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:49.825Z - Time taken for 'build-project-configs' 95.63807799946517ms
+[@nxrocks/nx-spring-boot]: Looking related projects inside the workspace...
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:49.872Z - Time taken for '@nxrocks/nx-spring-boot:createDependencies' 55.547415000386536ms
+Time for 'build typescript dependencies' 10.465200999751687
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:49.950Z - Wrote project graph cache to /Users/utkarshsingh/test/testCursorCli/.nx/workspace-data/project-graph.json
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:49.950Z - [SYNC]: collect registered sync generators
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:49.950Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:49.951Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:49.951Z - Time taken for 'total execution time for createProjectGraph()' 115.29583500046283ms
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:50.976Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:50.986Z - [WATCHER]: apps/api/src/main/java/com/example/api/HelloController.java was modified
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:51.188Z - [REQUEST]: Updated workspace context based on watched changes, recomputing project graph...
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:51.189Z - [REQUEST]: apps/api/src/main/java/com/example/api/HelloController.java
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:51.189Z - [REQUEST]: 
+Time for '@nxrocks/nx-spring-boot:createNodes' 3.721916999667883
+Time for 'nx/core/package-json:createNodes' 1.5870099999010563
+Time for 'nx/js/dependencies-and-lockfile:createNodes' 12.605241999961436
+Time for 'nx/core/project-json:createNodes' 0.39571100007742643
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:51.293Z - [REQUEST]: Responding to the client. handleHashGlob
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:51.293Z - Done responding to the client handleHashGlob
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:51.293Z - Handled HASH_GLOB. Handling time: 6. Response time: 0.
+Time for '@nx/next/plugin:createNodes' 44.434685999527574
+Time for 'total for sendMessageToDaemon()' 41.88315200060606
+Time for 'deserialize daemon response' 0.04582800064235926
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:51.302Z - [REQUEST]: Responding to the client. handleHashMultiGlob
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:51.303Z - Done responding to the client handleHashMultiGlob
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:51.303Z - Handled HASH_GLOB. Handling time: 8. Response time: 1.
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:51.303Z - Time taken for 'hash changed files from watcher' 0.15103999990969896ms
+Time for '@nx/jest/plugin:createNodes' 51.156434000469744
+Time for 'total for sendMessageToDaemon()' 42.11782400030643
+Time for 'deserialize daemon response' 0.025260000489652157
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:51.328Z - Time taken for 'build-project-configs' 67.87133700028062ms
+[@nxrocks/nx-spring-boot]: Looking related projects inside the workspace...
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:51.340Z - Time taken for '@nxrocks/nx-spring-boot:createDependencies' 17.035775000229478ms
+Time for 'build typescript dependencies' 0.03516499977558851
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:51.416Z - Wrote project graph cache to /Users/utkarshsingh/test/testCursorCli/.nx/workspace-data/project-graph.json
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:51.416Z - [SYNC]: collect registered sync generators
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:51.416Z - [SYNC]: project graph hash is the same, not collecting task sync generators
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:51.416Z - [SYNC]: nx.json hash is the same, not collecting global sync generators
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:46:51.417Z - Time taken for 'total execution time for createProjectGraph()' 80.52152100019157ms
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:12.226Z - [REQUEST]: Responding to the client. handleRecordTaskRuns
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:12.228Z - Done responding to the client handleRecordTaskRuns
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:12.228Z - Handled RECORD_TASK_RUNS. Handling time: 1. Response time: 2.
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:12.230Z - Closed a connection. Number of open connections: 4
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:12.232Z - [REQUEST]: Responding to the client. handleGetFlakyTasks
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:12.232Z - Done responding to the client handleGetFlakyTasks
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:12.232Z - Handled GET_FLAKY_TASKS. Handling time: 1. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:12.253Z - [REQUEST]: Responding to the client. handleRunPostTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:12.253Z - Done responding to the client handleRunPostTasksExecution
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:12.253Z - Handled POST_TASKS_EXECUTION. Handling time: 1. Response time: 0.
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:12.253Z - Time taken for 'postTasksExecution' 0.29137699957937ms
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:12.283Z - Closed a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:12.285Z - Closed a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:12.288Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:16.166Z - Established a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:16.166Z - Closed a connection. Number of open connections: 2
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:16.169Z - Established a connection. Number of open connections: 3
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:16.173Z - [REQUEST]: Client Request for Project Graph Received
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:16.174Z - Reusing in-memory cached project graph because no files changed.
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:16.174Z - [REQUEST]: Responding to the client. project-graph
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:16.180Z - Time taken for 'total for creating and serializing project graph' 0.6621089996770024ms
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:16.191Z - Done responding to the client project-graph
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:16.191Z - Handled REQUEST_PROJECT_GRAPH. Handling time: 1. Response time: 17.
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:17.347Z - [WATCHER]: Processing file changes in outputs
+[NX v21.3.11 Daemon Server] - 2025-08-10T15:52:17.537Z - Closed a connection. Number of open connections: 2
