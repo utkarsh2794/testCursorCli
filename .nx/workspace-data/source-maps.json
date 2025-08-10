@@ -1,0 +1,644 @@
+{
+  "web": {
+    "root": [
+      "web/project.json",
+      "nx/core/project-json"
+    ],
+    "targets": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.build": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.build.options": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.build.dependsOn": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.build.cache": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.build.inputs": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.build.outputs": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.build.executor": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.build.options.cwd": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.build.options.tty": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.build.options.command": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.dev": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.dev.continuous": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.dev.options": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.dev.executor": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.dev.options.cwd": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.dev.options.command": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.start": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.start.continuous": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.start.options": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.start.dependsOn": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.start.executor": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.start.options.cwd": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.start.options.command": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.serve-static": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.serve-static.continuous": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.serve-static.options": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.serve-static.dependsOn": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.serve-static.executor": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.serve-static.options.cwd": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.serve-static.options.command": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.build-deps": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.build-deps.dependsOn": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.watch-deps": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.watch-deps.continuous": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.watch-deps.dependsOn": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.watch-deps.executor": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.watch-deps.options": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.watch-deps.options.command": [
+      "web/next.config.js",
+      "@nx/next/plugin"
+    ],
+    "targets.test": [
+      "web/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.options": [
+      "web/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata": [
+      "web/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.cache": [
+      "web/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.inputs": [
+      "web/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.outputs": [
+      "web/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.executor": [
+      "web/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.options.cwd": [
+      "web/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.options.env": [
+      "web/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.options.command": [
+      "web/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.technologies": [
+      "web/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.technologies.0": [
+      "web/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.description": [
+      "web/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.help": [
+      "web/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.help.command": [
+      "web/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "targets.test.metadata.help.example": [
+      "web/jest.config.ts",
+      "@nx/jest/plugin"
+    ],
+    "name": [
+      "web/project.json",
+      "nx/core/project-json"
+    ],
+    "$schema": [
+      "web/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "web/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "web/project.json",
+      "nx/core/project-json"
+    ],
+    "// targets": [
+      "web/project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "web/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  "apps/api": {
+    "root": [
+      "apps/api/project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "apps/api/project.json",
+      "nx/core/project-json"
+    ],
+    "projectType": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "tags": [
+      "apps/api/build.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "tags.type:nx-spring-boot": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets": [
+      "apps/api/build.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.build": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.build.executor": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.build.options": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.build.cache": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.build.dependsOn": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.build.outputs": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.build.options.root": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.build.options.runFromParentModule": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.install": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.install.executor": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.install.options": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.install.cache": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.install.dependsOn": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.install.outputs": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.install.options.root": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.install.options.runFromParentModule": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.test": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.test.executor": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.test.options": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.test.outputs": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.test.options.root": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.test.options.runFromParentModule": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.clean": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.clean.executor": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.clean.options": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.clean.options.root": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.clean.options.runFromParentModule": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.format": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.format.executor": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.format.options": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.format.options.root": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.format.options.runFromParentModule": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.apply-format": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.apply-format.executor": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.apply-format.options": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.apply-format.options.root": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.apply-format.options.runFromParentModule": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.check-format": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.check-format.executor": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.check-format.options": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.check-format.options.root": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.check-format.options.runFromParentModule": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.run": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.run.executor": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.run.options": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.run.dependsOn": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.run.options.root": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.run.options.runFromParentModule": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.serve": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.serve.executor": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.serve.options": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.serve.dependsOn": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.serve.options.root": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.serve.options.runFromParentModule": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.build-image": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.build-image.executor": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.build-image.options": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.build-image.outputs": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.build-image.options.root": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.build-image.options.runFromParentModule": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.build-info": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.build-info.executor": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.build-info.options": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.build-info.options.root": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "targets.build-info.options.runFromParentModule": [
+      "apps/api/settings.gradle",
+      "@nxrocks/nx-spring-boot"
+    ],
+    "$schema": [
+      "apps/api/project.json",
+      "nx/core/project-json"
+    ],
+    "sourceRoot": [
+      "apps/api/project.json",
+      "nx/core/project-json"
+    ]
+  },
+  ".": {
+    "root": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "name": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "tags": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:public": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.description": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageMain": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.executor": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.options": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.metadata": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.options.script": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.metadata.scriptContent": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test.metadata.runCommand": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.executor": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.dependsOn": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.nx-release-publish.options": [
+      "package.json",
+      "nx/core/package-json"
+    ]
+  }
+}

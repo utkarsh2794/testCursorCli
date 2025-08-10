@@ -1,0 +1,255 @@
+{
+  "version": "6.0",
+  "nxVersion": "21.3.11",
+  "pathMappings": {},
+  "nxJsonPlugins": [
+    {
+      "name": "@nx/next/plugin",
+      "options": {
+        "startTargetName": "start",
+        "buildTargetName": "build",
+        "devTargetName": "dev",
+        "serveStaticTargetName": "serve-static",
+        "buildDepsTargetName": "build-deps",
+        "watchDepsTargetName": "watch-deps"
+      }
+    },
+    {
+      "name": "@nx/jest/plugin",
+      "options": {
+        "targetName": "test"
+      }
+    },
+    {
+      "name": "@nxrocks/nx-spring-boot",
+      "version": "^11.0.1",
+      "options": {
+        "buildTargetName": "build",
+        "installTargetName": "install",
+        "testTargetName": "test",
+        "cleanTargetName": "clean",
+        "formatTargetName": "format",
+        "applyFormatTargetName": "apply-format",
+        "checkFormatTargetName": "check-format",
+        "runTargetName": "run",
+        "serveTargetName": "serve",
+        "buildImageTargetName": "build-image",
+        "buildInfoTargetName": "build-info"
+      }
+    }
+  ],
+  "fileMap": {
+    "nonProjectFiles": [],
+    "projectFileMap": {
+      "api": [
+        {
+          "file": "apps/api/.gitattributes",
+          "hash": "6534659892434431976"
+        },
+        {
+          "file": "apps/api/.gitignore",
+          "hash": "14197783254009016118"
+        },
+        {
+          "file": "apps/api/build.gradle",
+          "hash": "15483017430428925382"
+        },
+        {
+          "file": "apps/api/gradle/wrapper/gradle-wrapper.jar",
+          "hash": "5961704579857758315"
+        },
+        {
+          "file": "apps/api/gradle/wrapper/gradle-wrapper.properties",
+          "hash": "926483970941658266"
+        },
+        {
+          "file": "apps/api/gradlew",
+          "hash": "2029539514094064532"
+        },
+        {
+          "file": "apps/api/gradlew.bat",
+          "hash": "7267036690545437270"
+        },
+        {
+          "file": "apps/api/project.json",
+          "hash": "5224412905138381930"
+        },
+        {
+          "file": "apps/api/settings.gradle",
+          "hash": "12816218764147265766"
+        },
+        {
+          "file": "apps/api/src/main/java/com/example/api/ApiApplication.java",
+          "hash": "9200407750253138987"
+        },
+        {
+          "file": "apps/api/src/main/java/com/example/api/HelloController.java",
+          "hash": "14734766447634249237"
+        },
+        {
+          "file": "apps/api/src/main/resources/application.properties",
+          "hash": "7942556417215159097"
+        },
+        {
+          "file": "apps/api/src/test/java/com/example/api/ApiApplicationTests.java",
+          "hash": "251772303256987196"
+        }
+      ],
+      "web": [
+        {
+          "file": "web/.swcrc",
+          "hash": "2742566327615098680"
+        },
+        {
+          "file": "web/index.d.ts",
+          "hash": "5498222895072842432"
+        },
+        {
+          "file": "web/jest.config.ts",
+          "hash": "3594607441567666569",
+          "deps": [
+            "npm:jest",
+            "npm:next"
+          ]
+        },
+        {
+          "file": "web/next-env.d.ts",
+          "hash": "1320675027584673186"
+        },
+        {
+          "file": "web/next.config.js",
+          "hash": "6786446635733741296",
+          "deps": [
+            "npm:@nx/next"
+          ]
+        },
+        {
+          "file": "web/project.json",
+          "hash": "6062523964513266732"
+        },
+        {
+          "file": "web/public/.gitkeep",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "web/public/favicon.ico",
+          "hash": "9303420814833116677"
+        },
+        {
+          "file": "web/specs/index.spec.tsx",
+          "hash": "2873936096691223229",
+          "deps": [
+            "npm:react",
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "web/src/app/api/hello/route.ts",
+          "hash": "495073956729887886"
+        },
+        {
+          "file": "web/src/app/global.css",
+          "hash": "2063387531564215811"
+        },
+        {
+          "file": "web/src/app/layout.tsx",
+          "hash": "3199602742003048733"
+        },
+        {
+          "file": "web/src/app/page.module.css",
+          "hash": "4786619528779355986"
+        },
+        {
+          "file": "web/src/app/page.tsx",
+          "hash": "8319563582759263707"
+        },
+        {
+          "file": "web/tsconfig.json",
+          "hash": "18117915784392045893"
+        },
+        {
+          "file": "web/tsconfig.spec.json",
+          "hash": "11067654942057386280"
+        }
+      ],
+      "@workspace/testcursorcli": [
+        {
+          "file": ".gitignore",
+          "hash": "15641324059845053303"
+        },
+        {
+          "file": ".prettierignore",
+          "hash": "14688272390704683536"
+        },
+        {
+          "file": ".prettierrc",
+          "hash": "16267754514737964994"
+        },
+        {
+          "file": "jest.config.ts",
+          "hash": "6870352021923392442",
+          "deps": [
+            "npm:jest",
+            "npm:@nx/jest"
+          ]
+        },
+        {
+          "file": "jest.preset.js",
+          "hash": "9430166341120122740",
+          "deps": [
+            "npm:@nx/jest"
+          ]
+        },
+        {
+          "file": "nx.json",
+          "hash": "9839809651459209534"
+        },
+        {
+          "file": "package-lock.json",
+          "hash": "10464902997045755431"
+        },
+        {
+          "file": "package.json",
+          "hash": "6390096408205181253",
+          "deps": [
+            "npm:@nx/jest",
+            "npm:@nx/js",
+            "npm:@nx/next",
+            "npm:@nxrocks/nx-spring-boot",
+            "npm:@swc-node/register",
+            "npm:@swc/cli",
+            "npm:@swc/core",
+            "npm:@swc/helpers",
+            "npm:@testing-library/dom",
+            "npm:@testing-library/react",
+            "npm:@types/jest",
+            "npm:@types/node",
+            "npm:@types/react",
+            "npm:@types/react-dom",
+            "npm:babel-jest",
+            "npm:jest",
+            "npm:jest-environment-jsdom",
+            "npm:jest-util",
+            "npm:nx",
+            "npm:prettier",
+            "npm:ts-jest",
+            "npm:ts-node",
+            "npm:tslib",
+            "npm:typescript",
+            "npm:next",
+            "npm:react",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "project-graph.json",
+          "hash": "18252389112754717813"
+        },
+        {
+          "file": "tsconfig.base.json",
+          "hash": "16936441711144470533"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,73 @@
+Executing command: ./gradlew bootRun 
+Starting a Gradle Daemon, 1 busy and 1 incompatible Daemons could not be reused, use --status for details
+> Task :bootBuildInfo
+> Task :compileJava UP-TO-DATE
+> Task :processResources UP-TO-DATE
+> Task :classes
+> Task :resolveMainClassName
+
+> Task :bootRun
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.4)
+
+2025-08-10T21:09:28.145+05:30  INFO 22022 --- [api] [           main] com.example.api.ApiApplication           : Starting ApiApplication using Java 17.0.16 with PID 22022 (/Users/utkarshsingh/test/testCursorCli/apps/api/build/classes/java/main started by utkarshsingh in /Users/utkarshsingh/test/testCursorCli/apps/api)
+2025-08-10T21:09:28.157+05:30  INFO 22022 --- [api] [           main] com.example.api.ApiApplication           : No active profile set, falling back to 1 default profile: "default"
+2025-08-10T21:09:30.799+05:30  INFO 22022 --- [api] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-10T21:09:30.827+05:30  INFO 22022 --- [api] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-10T21:09:30.828+05:30  INFO 22022 --- [api] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-10T21:09:30.929+05:30  INFO 22022 --- [api] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-10T21:09:30.931+05:30  INFO 22022 --- [api] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2628 ms
+2025-08-10T21:09:31.662+05:30  WARN 22022 --- [api] [           main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2025-08-10T21:09:31.695+05:30  INFO 22022 --- [api] [           main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-08-10T21:09:31.732+05:30 ERROR 22022 --- [api] [           main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8080 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8080 or configure this application to listen on another port.
+
+
+> Task :bootRun FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':bootRun'.
+> Process 'command '/Library/Java/JavaVirtualMachines/temurin-17.jdk/Contents/Home/bin/java'' finished with non-zero exit value 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 1m 5s
+5 actionable tasks: 3 executed, 2 up-to-date
+[1m[31mFailed to execute command: ./gradlew bootRun [39m[22m
+[1m[31mError: Command failed: ./gradlew bootRun [39m[22m
+[1m[31m    at checkExecSyncError (node:child_process:890:11)[39m[22m
+[1m[31m    at execSync (node:child_process:962:15)[39m[22m
+[1m[31m    at runBuilderCommand (/Users/utkarshsingh/test/testCursorCli/node_modules/@nxrocks/common-jvm/src/lib/utils/utils.js:52:38)[39m[22m
+[1m[31m    at runBootPluginCommand (/Users/utkarshsingh/test/testCursorCli/node_modules/@nxrocks/nx-spring-boot/src/utils/boot-utils.js:22:47)[39m[22m
+[1m[31m    at runExecutor (/Users/utkarshsingh/test/testCursorCli/node_modules/@nxrocks/nx-spring-boot/src/executors/run/executor.js:8:50)[39m[22m
+[1m[31m    at runExecutorInternal (/Users/utkarshsingh/test/testCursorCli/node_modules/nx/src/command-line/run/run.js:98:19)[39m[22m
+[1m[31m    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)[39m[22m
+[1m[31m    at async /Users/utkarshsingh/test/testCursorCli/node_modules/nx/src/command-line/run/run.js:176:44[39m[22m
+[1m[31m    at async handleErrors (/Users/utkarshsingh/test/testCursorCli/node_modules/nx/src/utils/handle-errors.js:8:24)[39m[22m
+[1m[31m    at async process.<anonymous> (/Users/utkarshsingh/test/testCursorCli/node_modules/nx/bin/run-executor.js:59:28)[39m[22m

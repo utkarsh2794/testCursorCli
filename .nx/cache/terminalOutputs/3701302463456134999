@@ -1,0 +1,60 @@
+Executing command: ./gradlew bootRun 
+Downloading https://services.gradle.org/distributions/gradle-8.14.3-bin.zip
+.............10%.............20%.............30%.............40%.............50%.............60%.............70%.............80%.............90%..............100%
+
+Welcome to Gradle 8.14.3!
+
+Here are the highlights of this release:
+ - Java 24 support
+ - GraalVM Native Image toolchain selection
+ - Enhancements to test reporting
+ - Build Authoring improvements
+
+For more details see https://docs.gradle.org/8.14.3/release-notes.html
+
+Starting a Gradle Daemon (subsequent builds will be faster)
+
+
+[2A[1B[1m> Starting Daemon[m[17D[1B[1A[1m> Starting Daemon > Connecting to Daemon[m[40D[1B[1A[1m> Starting Daemon[m[0K[17D[1B[1A> IDLE[0K[6D[1B[2A[1m<[0;1m-------------> 0% INITIALIZING [83ms][m[38D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [183ms][m[39D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [283ms][m[39D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [380ms][m[39D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [480ms][m[39D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [583ms][m[39D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [683ms][m[39D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [783ms][m[39D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [882ms][m[39D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [983ms][m[39D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [1s][m[0K[36D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [2s][m[36D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [3s][m[36D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [4s][m[36D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [5s][m[36D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [6s][m[36D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [7s][m[36D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [8s][m[36D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [9s][m[36D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [10s][m[37D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [11s][m[37D[2B[1A[1m> Evaluating settings[m[21D[1B[2A[1m<[0;1m-------------> 0% INITIALIZING [12s][m[37D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [13s][m[37D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [14s][m[37D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [15s][m[37D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [16s][m[37D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [17s][m[37D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [18s][m[37D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [19s][m[37D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [20s][m[37D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [21s][m[37D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [22s][m[37D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [23s][m[37D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [24s][m[37D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [25s][m[37D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [26s][m[37D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [27s][m[37D[2B[2A[1m<[0;1m-------------> 0% INITIALIZING [28s][m[37D[2B[1A> IDLE[0K[6D[1B[2A[1m<[0;1m-------------> 0% CONFIGURING [28s][m[0K[36D[1B[1m> Loading projects[m[18D[1B[1A[1m> root project[m[0K[14D[1B[2A[1m<[0;1m-------------> 0% CONFIGURING [29s][m[36D[2B[2A[1m<[0;1m-------------> 0% CONFIGURING [30s][m[36D[2B[2A[1m<[0;1m-------------> 0% CONFIGURING [31s][m[36D[2B[2A[1m<[0;1m-------------> 0% CONFIGURING [32s][m[36D[2B[2A[1m<[0;1m-------------> 0% CONFIGURING [33s][m[36D[2B[2A[1m<[0;1m-------------> 0% CONFIGURING [34s][m[36D[2B[1A[1m> root project > Resolve dependencies of detachedConfiguration1[m[63D[1B[2A[1m<[0;1m-------------> 0% CONFIGURING [35s][m[36D[2B[1A[1m> root project > Resolve dependencies of detachedConfiguration1 > org.springfra[m[79D[1B[2A[1m<[0;1m-------------> 0% CONFIGURING [36s][m[36D[2B[2A[1m<[0;1m-------------> 0% CONFIGURING [37s][m[36D[2B[2A[1m<[0;1m-------------> 0% CONFIGURING [38s][m[36D[2B[2A[1m<[0;1m-------------> 0% CONFIGURING [39s][m[36D[2B[1A[1m> root project > Resolve dependencies of detachedConfiguration1[m[0K[63D[1B[2A[1m<[0;1m-------------> 0% CONFIGURING [40s][m[36D[2B[2A[1m<[0;1m-------------> 0% CONFIGURING [41s][m[36D[1B[1m> root project[m[0K[14D[1B[1A[1m> root project > Resolve dependencies of detachedConfiguration2 > io.spring.dep[m[79D[1B[1A[1m> root project[m[0K[14D[1B[2A[1m<[0;1m-------------> 0% CONFIGURING [42s][m[36D[2B[2A[1m<[0;1m-------------> 0% CONFIGURING [43s][m[36D[1B[1m> root project > Resolve dependencies of classpath > spring-boot-gradle-plugin-[m[79D[1B[2A[1m<[0;1m-------------> 0% CONFIGURING [44s][m[36D[2B[1A[1m> root project > Resolve dependencies of classpath[m[0K[50D[1B[1A[1m> root project > Resolve dependencies of classpath > spring-boot-gradle-plugin-[m[79D[1B[1A[1m> root project > Resolve dependencies of classpath[m[0K[50D[1B[1A[1m> root project > Resolve dependencies of classpath > dependency-management-plug[m[79D[1B[2A[1m<[0;1m-------------> 0% CONFIGURING [45s][m[36D[2B[1A[1m> root project > Resolve dependencies of classpath[m[0K[50D[1B[1A[1m> root project > Resolve dependencies of classpath > dependency-management-plug[m[79D[1B[1A[1m> root project[m[0K[14D[1B[2A[1m<[0;31;1m=============[0;39;1m> 100% CONFIGURING [45s][m[38D[1B> IDLE[0K[6D[1B[2A[0K
+[Incubating] Problems report is available at: file:///Users/utkarshsingh/test/testCursorCli/apps/api/build/reports/problems/problems-report.html
+[0K
+[0K
+[2A[1m<[0;31;1m=============[0;39;1m> 100% CONFIGURING [46s][m[38D[1B> IDLE[6D[1B[2A[0K
+[31mFAILURE: [39m[31mBuild failed with an exception.[39m
+
+* What went wrong:
+A problem occurred configuring root project 'api'.
+[33m> [39mCould not resolve all artifacts for configuration 'classpath'.
+   [33m> [39mCould not resolve org.springframework.boot:spring-boot-gradle-plugin:3.5.4.
+     Required by:
+         root project : > org.springframework.boot:org.springframework.boot.gradle.plugin:3.5.4
+      [33m> [39mDependency requires at least JVM runtime version 17. This build uses a Java 8 JVM.
+
+* Try:
+[33m> [39mRun this build using a Java 17 or newer JVM.
+[33m> [39mRun with [1m--stacktrace[m option to get the stack trace.
+[33m> [39mRun with [1m--info[m or [1m--debug[m option to get more log output.
+[33m> [39mRun with [1m--scan[m to get full insights.
+[33m> [39mGet more help at [1mhttps://help.gradle.org[m.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.14.3/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+[31;1mBUILD FAILED[0;39m in 2m 24s
+[0K
+[0K
+[2A[1m<[0;31;1m=============[0;39;1m> 100% CONFIGURING [46s][m[38D[1B> IDLE[6D[1B[2A[1m<[0;1m-------------> 0% WAITING[m[0K[26D[2B[2A[2K[1B[2K[1A[0m[?12l[?25h[1m[31mFailed to execute command: ./gradlew bootRun [39m[22m
+[1m[31mError: Command failed: ./gradlew bootRun [39m[22m
+[1m[31m    at checkExecSyncError (node:child_process:890:11)[39m[22m
+[1m[31m    at execSync (node:child_process:962:15)[39m[22m
+[1m[31m    at runBuilderCommand (/Users/utkarshsingh/test/testCursorCli/node_modules/@nxrocks/common-jvm/src/lib/utils/utils.js:52:38)[39m[22m
+[1m[31m    at runBootPluginCommand (/Users/utkarshsingh/test/testCursorCli/node_modules/@nxrocks/nx-spring-boot/src/utils/boot-utils.js:22:47)[39m[22m
+[1m[31m    at runExecutor (/Users/utkarshsingh/test/testCursorCli/node_modules/@nxrocks/nx-spring-boot/src/executors/run/executor.js:8:50)[39m[22m
+[1m[31m    at runExecutorInternal (/Users/utkarshsingh/test/testCursorCli/node_modules/nx/src/command-line/run/run.js:98:19)[39m[22m
+[1m[31m    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)[39m[22m
+[1m[31m    at async /Users/utkarshsingh/test/testCursorCli/node_modules/nx/src/command-line/run/run.js:176:44[39m[22m
+[1m[31m    at async handleErrors (/Users/utkarshsingh/test/testCursorCli/node_modules/nx/src/utils/handle-errors.js:8:24)[39m[22m
+[1m[31m    at async process.<anonymous> (/Users/utkarshsingh/test/testCursorCli/node_modules/nx/bin/run-executor.js:59:28)[39m[22m

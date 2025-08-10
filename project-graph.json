@@ -1,0 +1,337 @@
+{
+  "graph": {
+    "nodes": {
+      "api": {
+        "name": "api",
+        "type": "app",
+        "data": {
+          "root": "apps/api",
+          "name": "api",
+          "projectType": "application",
+          "tags": [
+            "type:nx-spring-boot"
+          ],
+          "targets": {
+            "build": {
+              "executor": "@nxrocks/nx-spring-boot:build",
+              "cache": true,
+              "dependsOn": [
+                "^install"
+              ],
+              "outputs": [
+                "{workspaceRoot}/apps/api/build"
+              ],
+              "options": {
+                "root": "apps/api",
+                "runFromParentModule": false
+              },
+              "configurations": {},
+              "parallelism": true
+            },
+            "install": {
+              "executor": "@nxrocks/nx-spring-boot:install",
+              "cache": true,
+              "dependsOn": [
+                "^install"
+              ],
+              "outputs": [
+                "{workspaceRoot}/apps/api/build"
+              ],
+              "options": {
+                "root": "apps/api",
+                "runFromParentModule": false
+              },
+              "configurations": {},
+              "parallelism": true
+            },
+            "test": {
+              "executor": "@nxrocks/nx-spring-boot:test",
+              "outputs": [
+                "{workspaceRoot}/apps/api/build"
+              ],
+              "options": {
+                "root": "apps/api",
+                "runFromParentModule": false
+              },
+              "configurations": {},
+              "parallelism": true
+            },
+            "clean": {
+              "executor": "@nxrocks/nx-spring-boot:clean",
+              "options": {
+                "root": "apps/api",
+                "runFromParentModule": false
+              },
+              "configurations": {},
+              "parallelism": true
+            },
+            "format": {
+              "executor": "@nxrocks/nx-spring-boot:format",
+              "options": {
+                "root": "apps/api",
+                "runFromParentModule": false
+              },
+              "configurations": {},
+              "parallelism": true
+            },
+            "apply-format": {
+              "executor": "@nxrocks/nx-spring-boot:apply-format",
+              "options": {
+                "root": "apps/api",
+                "runFromParentModule": false
+              },
+              "configurations": {},
+              "parallelism": true
+            },
+            "check-format": {
+              "executor": "@nxrocks/nx-spring-boot:check-format",
+              "options": {
+                "root": "apps/api",
+                "runFromParentModule": false
+              },
+              "configurations": {},
+              "parallelism": true
+            },
+            "run": {
+              "executor": "@nxrocks/nx-spring-boot:run",
+              "dependsOn": [
+                "^install"
+              ],
+              "options": {
+                "root": "apps/api",
+                "runFromParentModule": false
+              },
+              "configurations": {},
+              "parallelism": true
+            },
+            "serve": {
+              "executor": "@nxrocks/nx-spring-boot:serve",
+              "dependsOn": [
+                "^install"
+              ],
+              "options": {
+                "root": "apps/api",
+                "runFromParentModule": false
+              },
+              "configurations": {},
+              "parallelism": true
+            },
+            "build-image": {
+              "executor": "@nxrocks/nx-spring-boot:build-image",
+              "outputs": [
+                "{workspaceRoot}/apps/api/build"
+              ],
+              "options": {
+                "root": "apps/api",
+                "runFromParentModule": false
+              },
+              "configurations": {},
+              "parallelism": true
+            },
+            "build-info": {
+              "executor": "@nxrocks/nx-spring-boot:build-info",
+              "options": {
+                "root": "apps/api",
+                "runFromParentModule": false
+              },
+              "configurations": {},
+              "parallelism": true
+            }
+          },
+          "$schema": "../../node_modules/nx/schemas/project-schema.json",
+          "sourceRoot": "apps/api/src",
+          "implicitDependencies": []
+        }
+      },
+      "web": {
+        "name": "web",
+        "type": "app",
+        "data": {
+          "root": "web",
+          "targets": {
+            "build": {
+              "options": {
+                "cwd": "web",
+                "tty": false,
+                "command": "next build"
+              },
+              "dependsOn": [
+                "^build"
+              ],
+              "cache": true,
+              "inputs": [
+                "default",
+                "^default",
+                {
+                  "externalDependencies": [
+                    "next"
+                  ]
+                }
+              ],
+              "outputs": [
+                "{workspaceRoot}/web/.next/!(cache)/**/*",
+                "{workspaceRoot}/web/.next/!(cache)"
+              ],
+              "executor": "nx:run-commands",
+              "configurations": {},
+              "parallelism": true
+            },
+            "dev": {
+              "continuous": true,
+              "options": {
+                "cwd": "web",
+                "command": "next dev"
+              },
+              "executor": "nx:run-commands",
+              "configurations": {},
+              "parallelism": true
+            },
+            "start": {
+              "continuous": true,
+              "options": {
+                "cwd": "web",
+                "command": "next start"
+              },
+              "dependsOn": [
+                "build"
+              ],
+              "executor": "nx:run-commands",
+              "configurations": {},
+              "parallelism": true
+            },
+            "serve-static": {
+              "continuous": true,
+              "options": {
+                "cwd": "web",
+                "command": "next start"
+              },
+              "dependsOn": [
+                "build"
+              ],
+              "executor": "nx:run-commands",
+              "configurations": {},
+              "parallelism": true
+            },
+            "build-deps": {
+              "dependsOn": [
+                "^build"
+              ],
+              "configurations": {},
+              "options": {},
+              "parallelism": true,
+              "executor": "nx:noop"
+            },
+            "watch-deps": {
+              "continuous": true,
+              "dependsOn": [
+                "build-deps"
+              ],
+              "executor": "nx:run-commands",
+              "options": {
+                "command": "npx nx watch --projects web --includeDependentProjects -- npx nx build-deps web"
+              },
+              "configurations": {},
+              "parallelism": true
+            },
+            "test": {
+              "options": {
+                "cwd": "web",
+                "env": {
+                  "TS_NODE_COMPILER_OPTIONS": "{\"moduleResolution\":\"node10\",\"module\":\"commonjs\",\"customConditions\":null}"
+                },
+                "command": "jest"
+              },
+              "metadata": {
+                "technologies": [
+                  "jest"
+                ],
+                "description": "Run Jest Tests",
+                "help": {
+                  "command": "npx jest --help",
+                  "example": {
+                    "options": {
+                      "coverage": true
+                    }
+                  }
+                }
+              },
+              "cache": true,
+              "inputs": [
+                "default",
+                "^default",
+                {
+                  "externalDependencies": [
+                    "jest"
+                  ]
+                }
+              ],
+              "outputs": [],
+              "executor": "nx:run-commands",
+              "configurations": {},
+              "parallelism": true
+            }
+          },
+          "name": "web",
+          "$schema": "../node_modules/nx/schemas/project-schema.json",
+          "sourceRoot": "web",
+          "projectType": "application",
+          "tags": [],
+          "implicitDependencies": []
+        }
+      },
+      "@workspace/testcursorcli": {
+        "name": "@workspace/testcursorcli",
+        "type": "lib",
+        "data": {
+          "root": ".",
+          "name": "@workspace/testcursorcli",
+          "tags": [
+            "npm:public"
+          ],
+          "metadata": {
+            "targetGroups": {
+              "NPM Scripts": [
+                "test"
+              ]
+            },
+            "description": "",
+            "js": {
+              "packageName": "@workspace/testcursorcli",
+              "packageMain": "index.js",
+              "isInPackageManagerWorkspaces": true
+            }
+          },
+          "targets": {
+            "test": {
+              "executor": "nx:run-script",
+              "options": {
+                "script": "test"
+              },
+              "metadata": {
+                "scriptContent": "echo \"Error: no test specified\" && exit 1",
+                "runCommand": "npm run test"
+              },
+              "configurations": {},
+              "parallelism": true
+            },
+            "nx-release-publish": {
+              "executor": "@nx/js:release-publish",
+              "dependsOn": [
+                "^nx-release-publish"
+              ],
+              "options": {},
+              "configurations": {},
+              "parallelism": true
+            }
+          },
+          "implicitDependencies": []
+        }
+      }
+    },
+    "dependencies": {
+      "api": [],
+      "web": [],
+      "@workspace/testcursorcli": []
+    }
+  }
+}
